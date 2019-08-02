@@ -1,2 +1,2 @@
 ### Wiki Pages:
-* [https://github.com/lucaswhitaker22/bash_menus/wiki/Available-Menus](Available Menus)
+* [Available Menus](https://github.com/lucaswhitaker22/bash_menus/wiki/Available-Menus)
