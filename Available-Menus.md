@@ -1,10 +1,9 @@
+## Bash Menus: Available Menus
+### Menu 1:
+![Bash Menus - Menu 1](https://i.ibb.co/RbJ4fjM/menu1.png)
 
-***
-##Menu 1:
-![Menu 1](https://drive.google.com/file/d/1ye64CLuuSCem9flbINkac8wLI5oav2_i/view?usp=sharing)
+### Menu 2:
+![Bash Menus - Menu 2](https://i.ibb.co/Yj0JymR/Capture.png)
 
-##Menu 2:
-![](https://drive.google.com/file/d/1smWUAq0LApTehhiq-HFqlLZ8zNu4D_OU/view?usp=sharing)
-
-##Menu 3:
-![](https://drive.google.com/file/d/1ye64CLuuSCem9flbINkac8wLI5oav2_i/view?usp=sharing)
+### Menu 3:
+![Bash Menus - Menu 3](https://i.ibb.co/p3ywQHn/Capture2.png)
