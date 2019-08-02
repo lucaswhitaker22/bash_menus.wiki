@@ -1,9 +1,8 @@
 # Menu 1:
+![](https://drive.google.com/file/d/16pRxwiVEh7OPCIvOApytgIrfjAm_S9w0/view?usp=sharing)
 
- <span style="background-color: #FFFF00"> Menu Options </span>
+#Menu 2:
+![](https://drive.google.com/file/d/1smWUAq0LApTehhiq-HFqlLZ8zNu4D_OU/view?usp=sharing)
 
- 1. Restart
- 2. Save
- 3. Exit
-
- Enter your choice [1-3]
+#Menu 3:
+![](https://drive.google.com/file/d/1ye64CLuuSCem9flbINkac8wLI5oav2_i/view?usp=sharing)
